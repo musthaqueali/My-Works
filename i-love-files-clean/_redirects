@@ -1,3 +1,0 @@
-/api/*  http://ilovefiles.southindia.cloudapp.azure.com/api/:splat  200!
-/static/*  /:splat  200
-
